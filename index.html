@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الإجراءات التنفيذية لمعلم صعوبات التعلم</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Cairo',Arial,sans-serif;
+background:linear-gradient(135deg,#f5f7fa 0%,#c3cfe2 100%);
+padding:40px 20px;
+min-height:100vh;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+/* العنوان */
+.page-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.page-title h1{
+font-size:42px;
+font-weight:900;
+color:#1a202c;
+position:relative;
+padding-bottom:15px;
+}
+
+.page-title h1::after{
+content:'';
+position:absolute;
+bottom:0;
+left:50%;
+transform:translateX(-50%);
+width:70%;
+height:5px;
+background:linear-gradient(90deg,#e8dcc8,#e3d4e3,#c8e0e0,#ffd0d0,#d4e8d4);
+border-radius:10px;
+}
+
+/* الشبكة */
+.cards-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+/* البطاقة */
+.card{
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+cursor:pointer;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+.card-header{
+padding:25px;
+}
+
+.card-body{
+padding:40px 30px;
+text-align:center;
+font-weight:700;
+font-size:20px;
+color:#2d3748;
+}
+
+/* ألوان البطاقات */
+.card-1 .card-header{background:#e8dcc8;}
+.card-1 .card-body{background:#f9f3ea;}
+
+.card-2 .card-header{background:#e3d4e3;}
+.card-2 .card-body{background:#f5eef5;}
+
+.card-3 .card-header{background:#c8e0e0;}
+.card-3 .card-body{background:#e8f5f5;}
+
+.card-4 .card-header{background:#ffd0d0;}
+.card-4 .card-body{background:#ffe8e8;}
+
+.card-5 .card-header{background:#d4e8d4;}
+.card-5 .card-body{background:#eef8ee;}
+
+.card-6 .card-header{background:#ffe0c8;}
+.card-6 .card-body{background:#fff5e8;}
+
+.card-7 .card-header{background:#e3d4f5;}
+.card-7 .card-body{background:#f5eaff;}
+
+.card-8 .card-header{background:#d0f0f0;}
+.card-8 .card-body{background:#eafafa;}
+
+.card-9 .card-header{background:#ffe0f0;}
+.card-9 .card-body{background:#fff0f8;}
+
+.card-10 .card-header{background:#fff0d4;}
+.card-10 .card-body{background:#fffaeb;}
+
+.card-11 .card-header{background:#d8e6ff;}
+.card-11 .card-body{background:#eef4ff;}
+
+/* عارض الملفات */
+.viewer{
+display:none;
+margin-top:40px;
+text-align:center;
+}
+
+iframe{
+width:100%;
+height:650px;
+border:none;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+background:white;
+}
+
+.buttons{
+margin-top:25px;
+}
+
+.download-btn, .back-btn{
+padding:14px 30px;
+border:none;
+border-radius:50px;
+font-size:16px;
+font-weight:700;
+cursor:pointer;
+margin:5px;
+transition:0.3s;
+}
+
+.download-btn{
+background:#c8e0e0;
+}
+
+.download-btn:hover{
+background:#b2d6d6;
+}
+
+.back-btn{
+background:#ffd0d0;
+}
+
+.back-btn:hover{
+background:#ffbdbd;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="page-title">
+<h1>الإجراءات التنفيذية لمعلم صعوبات التعلم</h1>
+</div>
+
+<div class="cards-grid" id="cards">
+
+<div class="card card-1" onclick="openFile('pdf/referral.pdf')">
+<div class="card-header"></div>
+<div class="card-body">استمارة إحالة طالب للتشخيص</div>
+</div>
+
+<div class="card card-2" onclick="openFile('pdf/exit.pdf')">
+<div class="card-header"></div>
+<div class="card-body">استمارة إخراج الطالب من البرنامج</div>
+</div>
+
+<div class="card card-3" onclick="openFile('pdf/iep-evaluation.pdf')">
+<div class="card-header"></div>
+<div class="card-body">استمارة تقييم الخطة التربوية الفردية</div>
+</div>
+
+<div class="card card-4" onclick="openFile('pdf/parent-consent.pdf')">
+<div class="card-header"></div>
+<div class="card-body">استمارة موافقة ولي الأمر ودراسة الحالة</div>
+</div>
+
+<div class="card card-5" onclick="openFile('pdf/severe-plan.pdf')">
+<div class="card-header"></div>
+<div class="card-body">تحضير الخطة الفردية للصعوبة الشديدة</div>
+</div>
+
+<div class="card card-6" onclick="openFile('pdf/medium-plan.pdf')">
+<div class="card-header"></div>
+<div class="card-body">تحضير الخطة الفردية للمجموعة المتوسطة</div>
+</div>
+
+<div class="card card-7" onclick="openFile('pdf/math-test2.pdf')">
+<div class="card-header"></div>
+<div class="card-body">اختبار تشخيصي لمادة الرياضيات (المستوى الثاني)</div>
+</div>
+
+<div class="card card-8" onclick="openFile('pdf/iep-form.pdf')">
+<div class="card-header"></div>
+<div class="card-body">استمارة خطة تربوية فردية (برنامج التأهيل اللغوي)</div>
+</div>
+
+<div class="card card-9" onclick="openFile('pdf/teacher-log.pdf')">
+<div class="card-header"></div>
+<div class="card-body">سجل معلمة صعوبات التعلم 2025 – 2026</div>
+</div>
+
+<div class="card card-10" onclick="openFile('pdf/level-test.pdf')">
+<div class="card-header"></div>
+<div class="card-body">اختبار مسح اولي لغة عربية</div>
+</div>
+
+<div class="card card-11" onclick="openFile('pdf/rehabilitation-book.pdf')">
+<div class="card-header"></div>
+<div class="card-body">كتاب التأهيل التربوي</div>
+</div>
+
+</div>
+
+<!-- عارض -->
+<div class="viewer" id="viewer">
+<iframe id="pdfFrame"></iframe>
+
+<div class="buttons">
+<a id="downloadLink" download>
+<button class="download-btn">⬇ تنزيل الملف</button>
+</a>
+
+<button class="back-btn" onclick="closeViewer()">العودة للبطاقات</button>
+</div>
+</div>
+
+</div>
+
+<script>
+function openFile(path){
+document.getElementById("pdfFrame").src = path;
+document.getElementById("downloadLink").href = path;
+document.getElementById("cards").style.display="none";
+document.getElementById("viewer").style.display="block";
+}
+
+function closeViewer(){
+document.getElementById("viewer").style.display="none";
+document.getElementById("cards").style.display="grid";
+}
+</script>
+
+</body>
+</html>
